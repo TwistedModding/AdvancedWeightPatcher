@@ -1,0 +1,6304 @@
+{
+  "Rules": [
+    {
+      "Name": "Heavy Iron Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE3:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 50,
+        "PatchArmorRating": true,
+        "ArmorRating": 15.0
+      }
+    },
+    {
+      "Name": "Heavy Iron Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE3:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 25.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 25.0
+      }
+    },
+    {
+      "Name": "Heavy Iron Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE3:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 25,
+        "PatchArmorRating": true,
+        "ArmorRating": 10.0
+      }
+    },
+    {
+      "Name": "Heavy Iron Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE3:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 25,
+        "PatchArmorRating": true,
+        "ArmorRating": 10.0
+      }
+    },
+    {
+      "Name": "Heavy Iron Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE3:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 50,
+        "PatchArmorRating": true,
+        "ArmorRating": 20.0
+      }
+    },
+    {
+      "Name": "Heavy Iron Banded Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE4:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 50,
+        "PatchArmorRating": true,
+        "ArmorRating": 15.0
+      }
+    },
+    {
+      "Name": "Heavy Iron Banded Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE4:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 25.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 25.0
+      }
+    },
+    {
+      "Name": "Heavy Iron Banded Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE4:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 25,
+        "PatchArmorRating": true,
+        "ArmorRating": 10.0
+      }
+    },
+    {
+      "Name": "Heavy Iron Banded Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE4:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 25,
+        "PatchArmorRating": true,
+        "ArmorRating": 10.0
+      }
+    },
+    {
+      "Name": "Heavy Iron Banded Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE4:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 50,
+        "PatchArmorRating": true,
+        "ArmorRating": 20.0
+      }
+    },
+    {
+      "Name": "Heavy Hide Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDD:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 50,
+        "PatchArmorRating": true,
+        "ArmorRating": 15.0
+      }
+    },
+    {
+      "Name": "Heavy Hide Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDD:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 25.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 25.0
+      }
+    },
+    {
+      "Name": "Heavy Hide Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDD:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 25,
+        "PatchArmorRating": true,
+        "ArmorRating": 10.0
+      }
+    },
+    {
+      "Name": "Heavy Hide Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDD:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 25,
+        "PatchArmorRating": true,
+        "ArmorRating": 10.0
+      }
+    },
+    {
+      "Name": "Heavy Hide Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDD:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 50,
+        "PatchArmorRating": true,
+        "ArmorRating": 20.0
+      }
+    },
+    {
+      "Name": "Heavy Studded Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDF:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 50,
+        "PatchArmorRating": true,
+        "ArmorRating": 15.0
+      }
+    },
+    {
+      "Name": "Heavy Studded Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDF:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 25.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 25.0
+      }
+    },
+    {
+      "Name": "Heavy Studded Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDF:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 25,
+        "PatchArmorRating": true,
+        "ArmorRating": 10.0
+      }
+    },
+    {
+      "Name": "Heavy Studded Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDF:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 25,
+        "PatchArmorRating": true,
+        "ArmorRating": 10.0
+      }
+    },
+    {
+      "Name": "Heavy Studded Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDF:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 50,
+        "PatchArmorRating": true,
+        "ArmorRating": 20.0
+      }
+    },
+    {
+      "Name": "Light Iron Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE3:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.0,
+        "PatchValue": true,
+        "Value": 35,
+        "PatchArmorRating": true,
+        "ArmorRating": 10.0
+      }
+    },
+    {
+      "Name": "Light Iron Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE3:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 12.5,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 20.0
+      }
+    },
+    {
+      "Name": "Light Iron Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE3:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 2.5,
+        "PatchValue": true,
+        "Value": 18,
+        "PatchArmorRating": true,
+        "ArmorRating": 5.0
+      }
+    },
+    {
+      "Name": "Light Iron Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE3:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 2.5,
+        "PatchValue": true,
+        "Value": 18,
+        "PatchArmorRating": true,
+        "ArmorRating": 5.0
+      }
+    },
+    {
+      "Name": "Light Iron Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE3:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.0,
+        "PatchValue": true,
+        "Value": 35,
+        "PatchArmorRating": true,
+        "ArmorRating": 15.0
+      }
+    },
+    {
+      "Name": "Light Iron Banded Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE4:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.0,
+        "PatchValue": true,
+        "Value": 35,
+        "PatchArmorRating": true,
+        "ArmorRating": 10.0
+      }
+    },
+    {
+      "Name": "Light Iron Banded Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE4:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 12.5,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 20.0
+      }
+    },
+    {
+      "Name": "Light Iron Banded Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE4:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 2.5,
+        "PatchValue": true,
+        "Value": 18,
+        "PatchArmorRating": true,
+        "ArmorRating": 5.0
+      }
+    },
+    {
+      "Name": "Light Iron Banded Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE4:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 2.5,
+        "PatchValue": true,
+        "Value": 18,
+        "PatchArmorRating": true,
+        "ArmorRating": 5.0
+      }
+    },
+    {
+      "Name": "Light Iron Banded Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE4:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.0,
+        "PatchValue": true,
+        "Value": 35,
+        "PatchArmorRating": true,
+        "ArmorRating": 15.0
+      }
+    },
+    {
+      "Name": "Light Hide Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDD:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.0,
+        "PatchValue": true,
+        "Value": 35,
+        "PatchArmorRating": true,
+        "ArmorRating": 10.0
+      }
+    },
+    {
+      "Name": "Light Hide Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDD:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 12.5,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 20.0
+      }
+    },
+    {
+      "Name": "Light Hide Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDD:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 2.5,
+        "PatchValue": true,
+        "Value": 18,
+        "PatchArmorRating": true,
+        "ArmorRating": 5.0
+      }
+    },
+    {
+      "Name": "Light Hide Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDD:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 2.5,
+        "PatchValue": true,
+        "Value": 18,
+        "PatchArmorRating": true,
+        "ArmorRating": 5.0
+      }
+    },
+    {
+      "Name": "Light Hide Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDD:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.0,
+        "PatchValue": true,
+        "Value": 35,
+        "PatchArmorRating": true,
+        "ArmorRating": 15.0
+      }
+    },
+    {
+      "Name": "Light Studded Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDF:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.0,
+        "PatchValue": true,
+        "Value": 35,
+        "PatchArmorRating": true,
+        "ArmorRating": 10.0
+      }
+    },
+    {
+      "Name": "Light Studded Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDF:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 12.5,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 20.0
+      }
+    },
+    {
+      "Name": "Light Studded Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDF:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 2.5,
+        "PatchValue": true,
+        "Value": 18,
+        "PatchArmorRating": true,
+        "ArmorRating": 5.0
+      }
+    },
+    {
+      "Name": "Light Studded Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDF:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 2.5,
+        "PatchValue": true,
+        "Value": 18,
+        "PatchArmorRating": true,
+        "ArmorRating": 5.0
+      }
+    },
+    {
+      "Name": "Light Studded Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDF:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.0,
+        "PatchValue": true,
+        "Value": 35,
+        "PatchArmorRating": true,
+        "ArmorRating": 15.0
+      }
+    },
+    {
+      "Name": "Heavy Bonemold Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024101:Dragonborn.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 16.0
+      }
+    },
+    {
+      "Name": "Heavy Bonemold Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024101:Dragonborn.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 30.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 29.0
+      }
+    },
+    {
+      "Name": "Heavy Bonemold Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024101:Dragonborn.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 50,
+        "PatchArmorRating": true,
+        "ArmorRating": 11.0
+      }
+    },
+    {
+      "Name": "Heavy Bonemold Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024101:Dragonborn.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 50,
+        "PatchArmorRating": true,
+        "ArmorRating": 11.0
+      }
+    },
+    {
+      "Name": "Heavy Bonemold Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024101:Dragonborn.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 22.0
+      }
+    },
+    {
+      "Name": "Heavy Falmer Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CD0:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 16.0
+      }
+    },
+    {
+      "Name": "Heavy Falmer Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CD0:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 30.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 29.0
+      }
+    },
+    {
+      "Name": "Heavy Falmer Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CD0:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 50,
+        "PatchArmorRating": true,
+        "ArmorRating": 11.0
+      }
+    },
+    {
+      "Name": "Heavy Falmer Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CD0:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 50,
+        "PatchArmorRating": true,
+        "ArmorRating": 11.0
+      }
+    },
+    {
+      "Name": "Heavy Falmer Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CD0:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 22.0
+      }
+    },
+    {
+      "Name": "Heavy Stormcloak Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "0AC13A:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 16.0
+      }
+    },
+    {
+      "Name": "Heavy Stormcloak Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "0AC13A:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 30.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 29.0
+      }
+    },
+    {
+      "Name": "Heavy Stormcloak Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "0AC13A:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 50,
+        "PatchArmorRating": true,
+        "ArmorRating": 11.0
+      }
+    },
+    {
+      "Name": "Heavy Stormcloak Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "0AC13A:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 50,
+        "PatchArmorRating": true,
+        "ArmorRating": 11.0
+      }
+    },
+    {
+      "Name": "Heavy Stormcloak Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "0AC13A:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 22.0
+      }
+    },
+    {
+      "Name": "Heavy Steel Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE6:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 16.0
+      }
+    },
+    {
+      "Name": "Heavy Steel Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE6:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 30.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 29.0
+      }
+    },
+    {
+      "Name": "Heavy Steel Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE6:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 50,
+        "PatchArmorRating": true,
+        "ArmorRating": 11.0
+      }
+    },
+    {
+      "Name": "Heavy Steel Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE6:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 50,
+        "PatchArmorRating": true,
+        "ArmorRating": 11.0
+      }
+    },
+    {
+      "Name": "Heavy Steel Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE6:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 22.0
+      }
+    },
+    {
+      "Name": "Heavy Leather Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDB:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 16.0
+      }
+    },
+    {
+      "Name": "Heavy Leather Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDB:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 30.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 29.0
+      }
+    },
+    {
+      "Name": "Heavy Leather Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDB:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 50,
+        "PatchArmorRating": true,
+        "ArmorRating": 11.0
+      }
+    },
+    {
+      "Name": "Heavy Leather Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDB:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 50,
+        "PatchArmorRating": true,
+        "ArmorRating": 11.0
+      }
+    },
+    {
+      "Name": "Heavy Leather Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDB:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 22.0
+      }
+    },
+    {
+      "Name": "Heavy Imperial Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE2:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 16.0
+      }
+    },
+    {
+      "Name": "Heavy Imperial Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE2:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 30.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 29.0
+      }
+    },
+    {
+      "Name": "Heavy Imperial Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE2:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 50,
+        "PatchArmorRating": true,
+        "ArmorRating": 11.0
+      }
+    },
+    {
+      "Name": "Heavy Imperial Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE2:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 50,
+        "PatchArmorRating": true,
+        "ArmorRating": 11.0
+      }
+    },
+    {
+      "Name": "Heavy Imperial Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE2:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 22.0
+      }
+    },
+    {
+      "Name": "Heavy Imperial Studded Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE1:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 16.0
+      }
+    },
+    {
+      "Name": "Heavy Imperial Studded Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE1:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 30.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 29.0
+      }
+    },
+    {
+      "Name": "Heavy Imperial Studded Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE1:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 50,
+        "PatchArmorRating": true,
+        "ArmorRating": 11.0
+      }
+    },
+    {
+      "Name": "Heavy Imperial Studded Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE1:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 50,
+        "PatchArmorRating": true,
+        "ArmorRating": 11.0
+      }
+    },
+    {
+      "Name": "Heavy Imperial Studded Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE1:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 22.0
+      }
+    },
+    {
+      "Name": "Light Bonemold Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024101:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 6.0
+      }
+    },
+    {
+      "Name": "Light Bonemold Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024101:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 15.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 23.0
+      }
+    },
+    {
+      "Name": "Light Bonemold Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024101:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.0,
+        "PatchValue": true,
+        "Value": 35,
+        "PatchArmorRating": true,
+        "ArmorRating": 6.0
+      }
+    },
+    {
+      "Name": "Light Bonemold Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024101:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.0,
+        "PatchValue": true,
+        "Value": 35,
+        "PatchArmorRating": true,
+        "ArmorRating": 6.0
+      }
+    },
+    {
+      "Name": "Light Bonemold Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024101:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 17.0
+      }
+    },
+    {
+      "Name": "Light Falmer Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CD0:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 6.0
+      }
+    },
+    {
+      "Name": "Light Falmer Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CD0:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 15.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 23.0
+      }
+    },
+    {
+      "Name": "Light Falmer Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CD0:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.0,
+        "PatchValue": true,
+        "Value": 35,
+        "PatchArmorRating": true,
+        "ArmorRating": 6.0
+      }
+    },
+    {
+      "Name": "Light Falmer Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CD0:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.0,
+        "PatchValue": true,
+        "Value": 35,
+        "PatchArmorRating": true,
+        "ArmorRating": 6.0
+      }
+    },
+    {
+      "Name": "Light Falmer Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CD0:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 17.0
+      }
+    },
+    {
+      "Name": "Light Stormcloak Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "0AC13A:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 6.0
+      }
+    },
+    {
+      "Name": "Light Stormcloak Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "0AC13A:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 15.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 23.0
+      }
+    },
+    {
+      "Name": "Light Stormcloak Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "0AC13A:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.0,
+        "PatchValue": true,
+        "Value": 35,
+        "PatchArmorRating": true,
+        "ArmorRating": 6.0
+      }
+    },
+    {
+      "Name": "Light Stormcloak Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "0AC13A:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.0,
+        "PatchValue": true,
+        "Value": 35,
+        "PatchArmorRating": true,
+        "ArmorRating": 6.0
+      }
+    },
+    {
+      "Name": "Light Stormcloak Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "0AC13A:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 17.0
+      }
+    },
+    {
+      "Name": "Light Steel Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE6:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 6.0
+      }
+    },
+    {
+      "Name": "Light Steel Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE6:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 15.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 23.0
+      }
+    },
+    {
+      "Name": "Light Steel Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE6:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.0,
+        "PatchValue": true,
+        "Value": 35,
+        "PatchArmorRating": true,
+        "ArmorRating": 6.0
+      }
+    },
+    {
+      "Name": "Light Steel Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE6:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.0,
+        "PatchValue": true,
+        "Value": 35,
+        "PatchArmorRating": true,
+        "ArmorRating": 6.0
+      }
+    },
+    {
+      "Name": "Light Steel Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE6:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 17.0
+      }
+    },
+    {
+      "Name": "Light Leather Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDB:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 6.0
+      }
+    },
+    {
+      "Name": "Light Leather Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDB:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 15.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 23.0
+      }
+    },
+    {
+      "Name": "Light Leather Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDB:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.0,
+        "PatchValue": true,
+        "Value": 35,
+        "PatchArmorRating": true,
+        "ArmorRating": 6.0
+      }
+    },
+    {
+      "Name": "Light Leather Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDB:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.0,
+        "PatchValue": true,
+        "Value": 35,
+        "PatchArmorRating": true,
+        "ArmorRating": 6.0
+      }
+    },
+    {
+      "Name": "Light Leather Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDB:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 17.0
+      }
+    },
+    {
+      "Name": "Light Imperial Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE0:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 6.0
+      }
+    },
+    {
+      "Name": "Light Imperial Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE0:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 15.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 23.0
+      }
+    },
+    {
+      "Name": "Light Imperial Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE0:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.0,
+        "PatchValue": true,
+        "Value": 35,
+        "PatchArmorRating": true,
+        "ArmorRating": 6.0
+      }
+    },
+    {
+      "Name": "Light Imperial Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE0:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.0,
+        "PatchValue": true,
+        "Value": 35,
+        "PatchArmorRating": true,
+        "ArmorRating": 6.0
+      }
+    },
+    {
+      "Name": "Light Imperial Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE0:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 17.0
+      }
+    },
+    {
+      "Name": "Light Imperial Studded Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE1:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 6.0
+      }
+    },
+    {
+      "Name": "Light Imperial Studded Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE1:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 15.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 23.0
+      }
+    },
+    {
+      "Name": "Light Imperial Studded Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE1:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.0,
+        "PatchValue": true,
+        "Value": 35,
+        "PatchArmorRating": true,
+        "ArmorRating": 6.0
+      }
+    },
+    {
+      "Name": "Light Imperial Studded Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE1:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.0,
+        "PatchValue": true,
+        "Value": 35,
+        "PatchArmorRating": true,
+        "ArmorRating": 6.0
+      }
+    },
+    {
+      "Name": "Light Imperial Studded Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE1:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 17.0
+      }
+    },
+    {
+      "Name": "Heavy Vampire Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "01463E:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 10.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 18.0
+      }
+    },
+    {
+      "Name": "Heavy Vampire Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "01463E:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 35.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 33.0
+      }
+    },
+    {
+      "Name": "Heavy Vampire Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "01463E:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 7.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 13.0
+      }
+    },
+    {
+      "Name": "Heavy Vampire Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "01463E:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 7.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 13.0
+      }
+    },
+    {
+      "Name": "Heavy Vampire Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "01463E:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 10.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 25.0
+      }
+    },
+    {
+      "Name": "Heavy Dawnguard Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "0050C4:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 10.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 18.0
+      }
+    },
+    {
+      "Name": "Heavy Dawnguard Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "0050C4:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 35.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 33.0
+      }
+    },
+    {
+      "Name": "Heavy Dawnguard Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "0050C4:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 7.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 13.0
+      }
+    },
+    {
+      "Name": "Heavy Dawnguard Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "0050C4:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 7.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 13.0
+      }
+    },
+    {
+      "Name": "Heavy Dawnguard Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "0050C4:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 10.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 25.0
+      }
+    },
+    {
+      "Name": "Heavy Dawnguard Alt Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCD:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 10.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 18.0
+      }
+    },
+    {
+      "Name": "Heavy Dawnguard Alt Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCD:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 35.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 33.0
+      }
+    },
+    {
+      "Name": "Heavy Dawnguard Alt Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCD:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 7.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 13.0
+      }
+    },
+    {
+      "Name": "Heavy Dawnguard Alt Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCD:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 7.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 13.0
+      }
+    },
+    {
+      "Name": "Heavy Dawnguard Alt Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCD:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 10.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 25.0
+      }
+    },
+    {
+      "Name": "Heavy Falmer Hardened Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCE:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 10.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 18.0
+      }
+    },
+    {
+      "Name": "Heavy Falmer Hardened Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCE:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 35.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 33.0
+      }
+    },
+    {
+      "Name": "Heavy Falmer Hardened Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCE:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 7.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 13.0
+      }
+    },
+    {
+      "Name": "Heavy Falmer Hardened Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCE:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 7.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 13.0
+      }
+    },
+    {
+      "Name": "Heavy Falmer Hardened Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCE:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 10.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 25.0
+      }
+    },
+    {
+      "Name": "Heavy Steel Plate Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE7:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 10.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 18.0
+      }
+    },
+    {
+      "Name": "Heavy Steel Plate Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE7:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 35.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 33.0
+      }
+    },
+    {
+      "Name": "Heavy Steel Plate Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE7:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 7.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 13.0
+      }
+    },
+    {
+      "Name": "Heavy Steel Plate Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE7:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 7.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 13.0
+      }
+    },
+    {
+      "Name": "Heavy Steel Plate Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE7:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 10.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 25.0
+      }
+    },
+    {
+      "Name": "Heavy Scaled Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDE:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 10.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 18.0
+      }
+    },
+    {
+      "Name": "Heavy Scaled Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDE:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 35.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 33.0
+      }
+    },
+    {
+      "Name": "Heavy Scaled Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDE:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 7.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 13.0
+      }
+    },
+    {
+      "Name": "Heavy Scaled Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDE:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 7.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 13.0
+      }
+    },
+    {
+      "Name": "Heavy Scaled Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDE:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 10.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 25.0
+      }
+    },
+    {
+      "Name": "Heavy Dwarven Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD7:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 10.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 18.0
+      }
+    },
+    {
+      "Name": "Heavy Dwarven Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD7:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 35.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 33.0
+      }
+    },
+    {
+      "Name": "Heavy Dwarven Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD7:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 7.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 13.0
+      }
+    },
+    {
+      "Name": "Heavy Dwarven Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD7:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 7.0,
+        "PatchValue": true,
+        "Value": 100,
+        "PatchArmorRating": true,
+        "ArmorRating": 13.0
+      }
+    },
+    {
+      "Name": "Heavy Dwarven Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD7:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 10.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 25.0
+      }
+    },
+    {
+      "Name": "Light Vampire Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "01463E:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 18.0
+      }
+    },
+    {
+      "Name": "Light Vampire Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "01463E:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 17.5,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 33.0
+      }
+    },
+    {
+      "Name": "Light Vampire Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "01463E:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.5,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 7.0
+      }
+    },
+    {
+      "Name": "Light Vampire Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "01463E:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.5,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 7.0
+      }
+    },
+    {
+      "Name": "Light Vampire Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "01463E:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 20.0
+      }
+    },
+    {
+      "Name": "Light Dawnguard Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "0050C4:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 18.0
+      }
+    },
+    {
+      "Name": "Light Dawnguard Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "0050C4:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 17.5,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 33.0
+      }
+    },
+    {
+      "Name": "Light Dawnguard Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "0050C4:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.5,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 7.0
+      }
+    },
+    {
+      "Name": "Light Dawnguard Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "0050C4:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.5,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 7.0
+      }
+    },
+    {
+      "Name": "Light Dawnguard Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "0050C4:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 20.0
+      }
+    },
+    {
+      "Name": "Light Dawnguard Alt Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCD:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 18.0
+      }
+    },
+    {
+      "Name": "Light Dawnguard Alt Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCD:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 17.5,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 33.0
+      }
+    },
+    {
+      "Name": "Light Dawnguard Alt Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCD:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.5,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 7.0
+      }
+    },
+    {
+      "Name": "Light Dawnguard Alt Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCD:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.5,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 7.0
+      }
+    },
+    {
+      "Name": "Light Dawnguard Alt Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCD:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 20.0
+      }
+    },
+    {
+      "Name": "Light Falmer Hardened Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCE:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 18.0
+      }
+    },
+    {
+      "Name": "Light Falmer Hardened Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCE:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 17.5,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 33.0
+      }
+    },
+    {
+      "Name": "Light Falmer Hardened Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCE:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.5,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 7.0
+      }
+    },
+    {
+      "Name": "Light Falmer Hardened Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCE:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.5,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 7.0
+      }
+    },
+    {
+      "Name": "Light Falmer Hardened Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCE:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 20.0
+      }
+    },
+    {
+      "Name": "Light Steel Plate Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE7:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 18.0
+      }
+    },
+    {
+      "Name": "Light Steel Plate Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE7:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 17.5,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 33.0
+      }
+    },
+    {
+      "Name": "Light Steel Plate Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE7:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.5,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 7.0
+      }
+    },
+    {
+      "Name": "Light Steel Plate Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE7:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.5,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 7.0
+      }
+    },
+    {
+      "Name": "Light Steel Plate Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE7:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 20.0
+      }
+    },
+    {
+      "Name": "Light Scaled Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDE:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 18.0
+      }
+    },
+    {
+      "Name": "Light Scaled Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDE:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 17.5,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 33.0
+      }
+    },
+    {
+      "Name": "Light Scaled Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDE:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.5,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 7.0
+      }
+    },
+    {
+      "Name": "Light Scaled Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDE:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.5,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 7.0
+      }
+    },
+    {
+      "Name": "Light Scaled Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDE:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 20.0
+      }
+    },
+    {
+      "Name": "Light Dwarven Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD7:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 18.0
+      }
+    },
+    {
+      "Name": "Light Dwarven Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD7:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 17.5,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 33.0
+      }
+    },
+    {
+      "Name": "Light Dwarven Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD7:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.5,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 7.0
+      }
+    },
+    {
+      "Name": "Light Dwarven Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD7:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 3.5,
+        "PatchValue": true,
+        "Value": 70,
+        "PatchArmorRating": true,
+        "ArmorRating": 7.0
+      }
+    },
+    {
+      "Name": "Light Dwarven Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD7:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 20.0
+      }
+    },
+    {
+      "Name": "Heavy Nordic Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024105:Dragonborn.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 12.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 19.0
+      }
+    },
+    {
+      "Name": "Heavy Nordic Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024105:Dragonborn.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 40.0,
+        "PatchValue": true,
+        "Value": 800,
+        "PatchArmorRating": true,
+        "ArmorRating": 38.0
+      }
+    },
+    {
+      "Name": "Heavy Nordic Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024105:Dragonborn.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 14.0
+      }
+    },
+    {
+      "Name": "Heavy Nordic Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024105:Dragonborn.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 14.0
+      }
+    },
+    {
+      "Name": "Heavy Nordic Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024105:Dragonborn.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 12.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 28.0
+      }
+    },
+    {
+      "Name": "Heavy Chitin Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024103:Dragonborn.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 12.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 19.0
+      }
+    },
+    {
+      "Name": "Heavy Chitin Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024103:Dragonborn.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 40.0,
+        "PatchValue": true,
+        "Value": 800,
+        "PatchArmorRating": true,
+        "ArmorRating": 38.0
+      }
+    },
+    {
+      "Name": "Heavy Chitin Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024103:Dragonborn.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 14.0
+      }
+    },
+    {
+      "Name": "Heavy Chitin Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024103:Dragonborn.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 14.0
+      }
+    },
+    {
+      "Name": "Heavy Chitin Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024103:Dragonborn.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 12.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 28.0
+      }
+    },
+    {
+      "Name": "Heavy Falmer Heavy Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCF:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 12.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 19.0
+      }
+    },
+    {
+      "Name": "Heavy Falmer Heavy Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCF:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 40.0,
+        "PatchValue": true,
+        "Value": 800,
+        "PatchArmorRating": true,
+        "ArmorRating": 38.0
+      }
+    },
+    {
+      "Name": "Heavy Falmer Heavy Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCF:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 14.0
+      }
+    },
+    {
+      "Name": "Heavy Falmer Heavy Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCF:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 14.0
+      }
+    },
+    {
+      "Name": "Heavy Falmer Heavy Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCF:Dawnguard.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 12.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 28.0
+      }
+    },
+    {
+      "Name": "Heavy Orcish Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE5:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 12.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 19.0
+      }
+    },
+    {
+      "Name": "Heavy Orcish Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE5:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 40.0,
+        "PatchValue": true,
+        "Value": 800,
+        "PatchArmorRating": true,
+        "ArmorRating": 38.0
+      }
+    },
+    {
+      "Name": "Heavy Orcish Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE5:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 14.0
+      }
+    },
+    {
+      "Name": "Heavy Orcish Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE5:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 14.0
+      }
+    },
+    {
+      "Name": "Heavy Orcish Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE5:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 12.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 28.0
+      }
+    },
+    {
+      "Name": "Heavy Elven Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD9:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 12.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 19.0
+      }
+    },
+    {
+      "Name": "Heavy Elven Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD9:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 40.0,
+        "PatchValue": true,
+        "Value": 800,
+        "PatchArmorRating": true,
+        "ArmorRating": 38.0
+      }
+    },
+    {
+      "Name": "Heavy Elven Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD9:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 14.0
+      }
+    },
+    {
+      "Name": "Heavy Elven Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD9:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 14.0
+      }
+    },
+    {
+      "Name": "Heavy Elven Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD9:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 12.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 28.0
+      }
+    },
+    {
+      "Name": "Heavy Elven Gilded Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDA:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 12.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 19.0
+      }
+    },
+    {
+      "Name": "Heavy Elven Gilded Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDA:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 40.0,
+        "PatchValue": true,
+        "Value": 800,
+        "PatchArmorRating": true,
+        "ArmorRating": 38.0
+      }
+    },
+    {
+      "Name": "Heavy Elven Gilded Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDA:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 14.0
+      }
+    },
+    {
+      "Name": "Heavy Elven Gilded Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDA:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 200,
+        "PatchArmorRating": true,
+        "ArmorRating": 14.0
+      }
+    },
+    {
+      "Name": "Heavy Elven Gilded Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDA:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 12.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 28.0
+      }
+    },
+    {
+      "Name": "Light Nordic Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024105:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 14.0
+      }
+    },
+    {
+      "Name": "Light Nordic Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024105:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 20.0,
+        "PatchValue": true,
+        "Value": 560,
+        "PatchArmorRating": true,
+        "ArmorRating": 31.0
+      }
+    },
+    {
+      "Name": "Light Nordic Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024105:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 8.0
+      }
+    },
+    {
+      "Name": "Light Nordic Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024105:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 8.0
+      }
+    },
+    {
+      "Name": "Light Nordic Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024105:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 23.0
+      }
+    },
+    {
+      "Name": "Light Chitin Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024102:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 14.0
+      }
+    },
+    {
+      "Name": "Light Chitin Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024102:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 20.0,
+        "PatchValue": true,
+        "Value": 560,
+        "PatchArmorRating": true,
+        "ArmorRating": 31.0
+      }
+    },
+    {
+      "Name": "Light Chitin Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024102:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 8.0
+      }
+    },
+    {
+      "Name": "Light Chitin Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024102:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 8.0
+      }
+    },
+    {
+      "Name": "Light Chitin Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024102:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 23.0
+      }
+    },
+    {
+      "Name": "Light Falmer Light Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCF:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 14.0
+      }
+    },
+    {
+      "Name": "Light Falmer Light Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCF:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 20.0,
+        "PatchValue": true,
+        "Value": 560,
+        "PatchArmorRating": true,
+        "ArmorRating": 31.0
+      }
+    },
+    {
+      "Name": "Light Falmer Light Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCF:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 8.0
+      }
+    },
+    {
+      "Name": "Light Falmer Light Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCF:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 8.0
+      }
+    },
+    {
+      "Name": "Light Falmer Light Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "012CCF:Dawnguard.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 23.0
+      }
+    },
+    {
+      "Name": "Light Orcish Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE5:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 14.0
+      }
+    },
+    {
+      "Name": "Light Orcish Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE5:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 20.0,
+        "PatchValue": true,
+        "Value": 560,
+        "PatchArmorRating": true,
+        "ArmorRating": 31.0
+      }
+    },
+    {
+      "Name": "Light Orcish Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE5:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 8.0
+      }
+    },
+    {
+      "Name": "Light Orcish Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE5:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 8.0
+      }
+    },
+    {
+      "Name": "Light Orcish Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBE5:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 23.0
+      }
+    },
+    {
+      "Name": "Light Elven Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD9:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 14.0
+      }
+    },
+    {
+      "Name": "Light Elven Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD9:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 20.0,
+        "PatchValue": true,
+        "Value": 560,
+        "PatchArmorRating": true,
+        "ArmorRating": 31.0
+      }
+    },
+    {
+      "Name": "Light Elven Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD9:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 8.0
+      }
+    },
+    {
+      "Name": "Light Elven Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD9:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 8.0
+      }
+    },
+    {
+      "Name": "Light Elven Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD9:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 23.0
+      }
+    },
+    {
+      "Name": "Light Elven Gilded Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDA:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 14.0
+      }
+    },
+    {
+      "Name": "Light Elven Gilded Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDA:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 20.0,
+        "PatchValue": true,
+        "Value": 560,
+        "PatchArmorRating": true,
+        "ArmorRating": 31.0
+      }
+    },
+    {
+      "Name": "Light Elven Gilded Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDA:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 8.0
+      }
+    },
+    {
+      "Name": "Light Elven Gilded Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDA:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 8.0
+      }
+    },
+    {
+      "Name": "Light Elven Gilded Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDA:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 23.0
+      }
+    },
+    {
+      "Name": "Light Morag Tong Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "03A328:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 14.0
+      }
+    },
+    {
+      "Name": "Light Morag Tong Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "03A328:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 20.0,
+        "PatchValue": true,
+        "Value": 560,
+        "PatchArmorRating": true,
+        "ArmorRating": 31.0
+      }
+    },
+    {
+      "Name": "Light Morag Tong Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "03A328:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 8.0
+      }
+    },
+    {
+      "Name": "Light Morag Tong Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "03A328:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.0,
+        "PatchValue": true,
+        "Value": 140,
+        "PatchArmorRating": true,
+        "ArmorRating": 8.0
+      }
+    },
+    {
+      "Name": "Light Morag Tong Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "03A328:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 6.0,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 23.0
+      }
+    },
+    {
+      "Name": "Heavy Stalhrim Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024106:Dragonborn.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 14.0,
+        "PatchValue": true,
+        "Value": 800,
+        "PatchArmorRating": true,
+        "ArmorRating": 21.0
+      }
+    },
+    {
+      "Name": "Heavy Stalhrim Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024106:Dragonborn.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 45.0,
+        "PatchValue": true,
+        "Value": 1600,
+        "PatchArmorRating": true,
+        "ArmorRating": 44.0
+      }
+    },
+    {
+      "Name": "Heavy Stalhrim Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024106:Dragonborn.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 9.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 16.0
+      }
+    },
+    {
+      "Name": "Heavy Stalhrim Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024106:Dragonborn.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 9.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 16.0
+      }
+    },
+    {
+      "Name": "Heavy Stalhrim Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024106:Dragonborn.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 14.0,
+        "PatchValue": true,
+        "Value": 800,
+        "PatchArmorRating": true,
+        "ArmorRating": 32.0
+      }
+    },
+    {
+      "Name": "Heavy Ebony Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD8:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 14.0,
+        "PatchValue": true,
+        "Value": 800,
+        "PatchArmorRating": true,
+        "ArmorRating": 21.0
+      }
+    },
+    {
+      "Name": "Heavy Ebony Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD8:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 45.0,
+        "PatchValue": true,
+        "Value": 1600,
+        "PatchArmorRating": true,
+        "ArmorRating": 44.0
+      }
+    },
+    {
+      "Name": "Heavy Ebony Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD8:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 9.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 16.0
+      }
+    },
+    {
+      "Name": "Heavy Ebony Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD8:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 9.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 16.0
+      }
+    },
+    {
+      "Name": "Heavy Ebony Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD8:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 14.0,
+        "PatchValue": true,
+        "Value": 800,
+        "PatchArmorRating": true,
+        "ArmorRating": 32.0
+      }
+    },
+    {
+      "Name": "Heavy Glass Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDC:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 14.0,
+        "PatchValue": true,
+        "Value": 800,
+        "PatchArmorRating": true,
+        "ArmorRating": 21.0
+      }
+    },
+    {
+      "Name": "Heavy Glass Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDC:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 45.0,
+        "PatchValue": true,
+        "Value": 1600,
+        "PatchArmorRating": true,
+        "ArmorRating": 44.0
+      }
+    },
+    {
+      "Name": "Heavy Glass Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDC:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 9.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 16.0
+      }
+    },
+    {
+      "Name": "Heavy Glass Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDC:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 9.0,
+        "PatchValue": true,
+        "Value": 400,
+        "PatchArmorRating": true,
+        "ArmorRating": 16.0
+      }
+    },
+    {
+      "Name": "Heavy Glass Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDC:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 14.0,
+        "PatchValue": true,
+        "Value": 800,
+        "PatchArmorRating": true,
+        "ArmorRating": 32.0
+      }
+    },
+    {
+      "Name": "Light Stalhrim Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024107:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 7.0,
+        "PatchValue": true,
+        "Value": 560,
+        "PatchArmorRating": true,
+        "ArmorRating": 15.0
+      }
+    },
+    {
+      "Name": "Light Stalhrim Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024107:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 22.5,
+        "PatchValue": true,
+        "Value": 1120,
+        "PatchArmorRating": true,
+        "ArmorRating": 35.0
+      }
+    },
+    {
+      "Name": "Light Stalhrim Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024107:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.5,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 10.0
+      }
+    },
+    {
+      "Name": "Light Stalhrim Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024107:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.5,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 10.0
+      }
+    },
+    {
+      "Name": "Light Stalhrim Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "024107:Dragonborn.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 7.0,
+        "PatchValue": true,
+        "Value": 560,
+        "PatchArmorRating": true,
+        "ArmorRating": 26.0
+      }
+    },
+    {
+      "Name": "Light Ebony Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD8:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 7.0,
+        "PatchValue": true,
+        "Value": 560,
+        "PatchArmorRating": true,
+        "ArmorRating": 15.0
+      }
+    },
+    {
+      "Name": "Light Ebony Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD8:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 22.5,
+        "PatchValue": true,
+        "Value": 1120,
+        "PatchArmorRating": true,
+        "ArmorRating": 35.0
+      }
+    },
+    {
+      "Name": "Light Ebony Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD8:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.5,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 10.0
+      }
+    },
+    {
+      "Name": "Light Ebony Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD8:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.5,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 10.0
+      }
+    },
+    {
+      "Name": "Light Ebony Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD8:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 7.0,
+        "PatchValue": true,
+        "Value": 560,
+        "PatchArmorRating": true,
+        "ArmorRating": 26.0
+      }
+    },
+    {
+      "Name": "Light Nightingale Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "10FD61:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 7.0,
+        "PatchValue": true,
+        "Value": 560,
+        "PatchArmorRating": true,
+        "ArmorRating": 15.0
+      }
+    },
+    {
+      "Name": "Light Nightingale Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "10FD61:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 22.5,
+        "PatchValue": true,
+        "Value": 1120,
+        "PatchArmorRating": true,
+        "ArmorRating": 35.0
+      }
+    },
+    {
+      "Name": "Light Nightingale Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "10FD61:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.5,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 10.0
+      }
+    },
+    {
+      "Name": "Light Nightingale Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "10FD61:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.5,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 10.0
+      }
+    },
+    {
+      "Name": "Light Nightingale Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "10FD61:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 7.0,
+        "PatchValue": true,
+        "Value": 560,
+        "PatchArmorRating": true,
+        "ArmorRating": 26.0
+      }
+    },
+    {
+      "Name": "Light Glass Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDC:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 7.0,
+        "PatchValue": true,
+        "Value": 560,
+        "PatchArmorRating": true,
+        "ArmorRating": 15.0
+      }
+    },
+    {
+      "Name": "Light Glass Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDC:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 22.5,
+        "PatchValue": true,
+        "Value": 1120,
+        "PatchArmorRating": true,
+        "ArmorRating": 35.0
+      }
+    },
+    {
+      "Name": "Light Glass Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDC:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.5,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 10.0
+      }
+    },
+    {
+      "Name": "Light Glass Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDC:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 4.5,
+        "PatchValue": true,
+        "Value": 280,
+        "PatchArmorRating": true,
+        "ArmorRating": 10.0
+      }
+    },
+    {
+      "Name": "Light Glass Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBDC:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 7.0,
+        "PatchValue": true,
+        "Value": 560,
+        "PatchArmorRating": true,
+        "ArmorRating": 26.0
+      }
+    },
+    {
+      "Name": "Heavy Daedric Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD4:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 16.0,
+        "PatchValue": true,
+        "Value": 1600,
+        "PatchArmorRating": true,
+        "ArmorRating": 23.0
+      }
+    },
+    {
+      "Name": "Heavy Daedric Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD4:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 50.0,
+        "PatchValue": true,
+        "Value": 3200,
+        "PatchArmorRating": true,
+        "ArmorRating": 50.0
+      }
+    },
+    {
+      "Name": "Heavy Daedric Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD4:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 10.0,
+        "PatchValue": true,
+        "Value": 800,
+        "PatchArmorRating": true,
+        "ArmorRating": 18.0
+      }
+    },
+    {
+      "Name": "Heavy Daedric Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD4:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 10.0,
+        "PatchValue": true,
+        "Value": 800,
+        "PatchArmorRating": true,
+        "ArmorRating": 18.0
+      }
+    },
+    {
+      "Name": "Heavy Daedric Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD4:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 16.0,
+        "PatchValue": true,
+        "Value": 1600,
+        "PatchArmorRating": true,
+        "ArmorRating": 36.0
+      }
+    },
+    {
+      "Name": "Heavy Dragon Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD5:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 16.0,
+        "PatchValue": true,
+        "Value": 1600,
+        "PatchArmorRating": true,
+        "ArmorRating": 23.0
+      }
+    },
+    {
+      "Name": "Heavy Dragon Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD5:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 50.0,
+        "PatchValue": true,
+        "Value": 3200,
+        "PatchArmorRating": true,
+        "ArmorRating": 50.0
+      }
+    },
+    {
+      "Name": "Heavy Dragon Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD5:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 10.0,
+        "PatchValue": true,
+        "Value": 800,
+        "PatchArmorRating": true,
+        "ArmorRating": 18.0
+      }
+    },
+    {
+      "Name": "Heavy Dragon Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD5:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 10.0,
+        "PatchValue": true,
+        "Value": 800,
+        "PatchArmorRating": true,
+        "ArmorRating": 18.0
+      }
+    },
+    {
+      "Name": "Heavy Dragon Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD5:Skyrim.esm"
+          ],
+          "ArmorType": "HeavyArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 16.0,
+        "PatchValue": true,
+        "Value": 1600,
+        "PatchArmorRating": true,
+        "ArmorRating": 36.0
+      }
+    },
+    {
+      "Name": "Light Daedric Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD4:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 1120,
+        "PatchArmorRating": true,
+        "ArmorRating": 17.0
+      }
+    },
+    {
+      "Name": "Light Daedric Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD4:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 25.0,
+        "PatchValue": true,
+        "Value": 2240,
+        "PatchArmorRating": true,
+        "ArmorRating": 41.0
+      }
+    },
+    {
+      "Name": "Light Daedric Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD4:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 560,
+        "PatchArmorRating": true,
+        "ArmorRating": 12.0
+      }
+    },
+    {
+      "Name": "Light Daedric Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD4:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 560,
+        "PatchArmorRating": true,
+        "ArmorRating": 12.0
+      }
+    },
+    {
+      "Name": "Light Daedric Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD4:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 1120,
+        "PatchArmorRating": true,
+        "ArmorRating": 29.0
+      }
+    },
+    {
+      "Name": "Light Dragon Head",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD6:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Head"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 1120,
+        "PatchArmorRating": true,
+        "ArmorRating": 17.0
+      }
+    },
+    {
+      "Name": "Light Dragon Body",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD6:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Body"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 25.0,
+        "PatchValue": true,
+        "Value": 2240,
+        "PatchArmorRating": true,
+        "ArmorRating": 41.0
+      }
+    },
+    {
+      "Name": "Light Dragon Hands",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD6:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Hands"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 560,
+        "PatchArmorRating": true,
+        "ArmorRating": 12.0
+      }
+    },
+    {
+      "Name": "Light Dragon Feet",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD6:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Feet"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 5.0,
+        "PatchValue": true,
+        "Value": 560,
+        "PatchArmorRating": true,
+        "ArmorRating": 12.0
+      }
+    },
+    {
+      "Name": "Light Dragon Shield",
+      "Target": "Armor",
+      "Conditions": [
+        {
+          "Keywords": [
+            "06BBD6:Skyrim.esm"
+          ],
+          "ArmorType": "LightArmor",
+          "FirstPersonFlags": "Shield"
+        }
+      ],
+      "TargetValue": {
+        "PatchWeight": true,
+        "Weight": 8.0,
+        "PatchValue": true,
+        "Value": 1120,
+        "PatchArmorRating": true,
+        "ArmorRating": 29.0
+      }
+    }
+  ]
+}
